@@ -9,7 +9,7 @@ turns an ordinary `https://` link into the app link and opens it.
 ## UniGetUI
 
 ```
-https://gesugao-san.github.io/open/unigetui?manager=<manager>&source=<source>&id=<package>
+https://ges4.github.io/open/unigetui?manager=<manager>&source=<source>&id=<package>
 ```
 
 | Parameter | Short | Required | Default |
@@ -50,15 +50,15 @@ A manager missing from this table needs an explicit `source`.
 
 | Link | Opens |
 |------|-------|
-| [`/open/unigetui?s=gesu&i=NBT-Studio`](https://gesugao-san.github.io/open/unigetui?s=gesu&i=NBT-Studio) | `NBT-Studio` from the `gesu` bucket |
-| [`/open/unigetui?i=7zip`](https://gesugao-san.github.io/open/unigetui?i=7zip) | `7zip` from Scoop `main` |
-| [`/open/unigetui?m=scoop&s=extras&i=vlc`](https://gesugao-san.github.io/open/unigetui?m=scoop&s=extras&i=vlc) | `vlc` from Scoop `extras` |
-| [`/open/unigetui?m=winget&i=Microsoft.PowerToys`](https://gesugao-san.github.io/open/unigetui?m=winget&i=Microsoft.PowerToys) | PowerToys from WinGet |
+| [`/open/unigetui?s=gesu&i=NBT-Studio`](https://ges4.github.io/open/unigetui?s=gesu&i=NBT-Studio) | `NBT-Studio` from the `gesu` bucket |
+| [`/open/unigetui?i=7zip`](https://ges4.github.io/open/unigetui?i=7zip) | `7zip` from Scoop `main` |
+| [`/open/unigetui?m=scoop&s=extras&i=vlc`](https://ges4.github.io/open/unigetui?m=scoop&s=extras&i=vlc) | `vlc` from Scoop `extras` |
+| [`/open/unigetui?m=winget&i=Microsoft.PowerToys`](https://ges4.github.io/open/unigetui?m=winget&i=Microsoft.PowerToys) | PowerToys from WinGet |
 
 ### Markdown snippet
 
 ```markdown
-[Open in UniGetUI](https://gesugao-san.github.io/open/unigetui?s=gesu&i=NBT-Studio)
+[Open in UniGetUI](https://ges4.github.io/open/unigetui?s=gesu&i=NBT-Studio)
 ```
 
 ### Requirements
